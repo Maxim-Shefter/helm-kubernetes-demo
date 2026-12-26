@@ -236,7 +236,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         </div>
       </div>
     </div>
-    <p class="simnote">This runs in your browser. Hook order, weights, names and messages follow <a href="https://github.com/maxyana84-lab/helm-kubernetes-demo/tree/main/exercise-3/bluegreen">the blue-green chart</a> and <a href="https://github.com/maxyana84-lab/helm-kubernetes-demo/tree/main/exercise-4-cluster-autoscaler">the autoscaler exercise</a>. Timings are shortened from minutes to seconds.</p>
+    <p class="simnote">This runs in your browser. Hook order, weights, names and messages follow <a href="https://github.com/Maxim-Shefter/helm-kubernetes-demo/tree/main/exercise-3/bluegreen">the blue-green chart</a> and <a href="https://github.com/Maxim-Shefter/helm-kubernetes-demo/tree/main/exercise-4-cluster-autoscaler">the autoscaler exercise</a>. Timings are shortened from minutes to seconds.</p>
   </div>
 </section>
 
@@ -246,7 +246,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       <h2>Then the real thing: measured on a live cluster</h2>
       <div class="big" id="lpErr">0</div>
       <p>failed requests out of <b id="lpTot">2,336</b>, sent through the Ingress while the chart released, failed, released again and rolled back.</p>
-      <p style="color:var(--mute)">Every pull request starts a kind cluster with ingress-nginx and runs the chart under continuous traffic. One lost request fails the build. <a id="lpRun" href="https://github.com/maxyana84-lab/helm-kubernetes-demo/actions/runs/47908112630">Latest run</a> · <span id="lpMeta">Kubernetes v1.35, Helm 4</span></p>
+      <p style="color:var(--mute)">Every pull request starts a kind cluster with ingress-nginx and runs the chart under continuous traffic. One lost request fails the build. <a id="lpRun" href="https://github.com/Maxim-Shefter/helm-kubernetes-demo/actions/runs/47908112630">Latest run</a> · <span id="lpMeta">Kubernetes v1.35, Helm 4</span></p>
       <div class="found">
         <h3>What it caught on the way</h3>
         <ul>
@@ -291,7 +291,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 <section class="band zone" id="projects">
   <div class="wrap">
     <h2>Projects</h2>
-    <p>All in one repository: <a href="https://github.com/maxyana84-lab/helm-kubernetes-demo">helm-kubernetes-demo</a>.</p>
+    <p>All in one repository: <a href="https://github.com/Maxim-Shefter/helm-kubernetes-demo">helm-kubernetes-demo</a>.</p>
     <div class="grid" id="cards"></div>
   </div>
 </section>
@@ -309,7 +309,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       <h2 style="margin:0">Read the code and the CI runs</h2>
       <p>Charts, workflows and write-ups are public on GitHub.</p>
     </div>
-    <a class="btn" href="https://github.com/maxyana84-lab/helm-kubernetes-demo">github.com/maxyana84-lab</a>
+    <a class="btn" href="https://github.com/Maxim-Shefter/helm-kubernetes-demo">github.com/Maxim-Shefter</a>
   </div>
 </section>
 
@@ -324,7 +324,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const REPO='https://github.com/maxyana84-lab/helm-kubernetes-demo/tree/main/';
+const REPO='https://github.com/Maxim-Shefter/helm-kubernetes-demo/tree/main/';
 
 /* ---------- static content ---------- */
 const jobs=[

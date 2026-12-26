@@ -1,9 +1,9 @@
 # DevOps & Cloud Engineering Portfolio: Kubernetes and Helm
 
-[![helm-ci](https://github.com/maxyana84-lab/helm-kubernetes-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/maxyana84-lab/helm-kubernetes-demo/actions/workflows/ci.yml)
-[![live-proof](https://github.com/maxyana84-lab/helm-kubernetes-demo/actions/workflows/live-proof.yml/badge.svg)](https://github.com/maxyana84-lab/helm-kubernetes-demo/actions/workflows/live-proof.yml)
+[![helm-ci](https://github.com/Maxim-Shefter/helm-kubernetes-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/Maxim-Shefter/helm-kubernetes-demo/actions/workflows/ci.yml)
+[![live-proof](https://github.com/Maxim-Shefter/helm-kubernetes-demo/actions/workflows/live-proof.yml/badge.svg)](https://github.com/Maxim-Shefter/helm-kubernetes-demo/actions/workflows/live-proof.yml)
 
-**Interactive portfolio site: [maxyana84-lab.github.io/helm-kubernetes-demo](https://maxyana84-lab.github.io/helm-kubernetes-demo/)**, with a live cluster simulator (blue-green release, failed release, rollback, Cluster Autoscaler) and the results of the latest live proof. The `live-proof` workflow republishes it from [`docs/`](docs/index.html) on every push to `main`.
+**Interactive portfolio site: [maxim-shefter.github.io/helm-kubernetes-demo](https://maxim-shefter.github.io/helm-kubernetes-demo/)**, with a live cluster simulator (blue-green release, failed release, rollback, Cluster Autoscaler) and the results of the latest live proof. The `live-proof` workflow republishes it from [`docs/`](docs/index.html) on every push to `main`.
 
 Hands-on DevOps / cloud engineering projects: applications packaged as **Helm charts**, deployed to **Kubernetes**, validated by a **GitHub Actions** pipeline, plus an **AWS EKS** autoscaling exercise. Every project says plainly what was tested on a real cluster and what was only rendered and validated.
 
@@ -11,7 +11,7 @@ Hands-on DevOps / cloud engineering projects: applications packaged as **Helm ch
 
 The [`live-proof`](.github/workflows/live-proof.yml) workflow runs the blue-green chart on a real `kind` cluster with ingress-nginx while a client sends a request through the Ingress every ~50 ms and records which slot answered. Any failed request fails the build.
 
-Latest run ([Kubernetes v1.35, Helm 4](https://github.com/maxyana84-lab/helm-kubernetes-demo/actions/runs/47908112630)):
+Latest run ([Kubernetes v1.35, Helm 4](https://github.com/Maxim-Shefter/helm-kubernetes-demo/actions/runs/47908112630)):
 
 | Phase | Requests | Failed | Served by blue / green |
 |---|---:|---:|---:|
