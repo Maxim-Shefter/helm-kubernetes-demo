@@ -29,7 +29,8 @@ jobs:
           config: exercise-3/live/kind.yaml
       - name: Install ingress-nginx
         run: |
-          kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.12.1/deploy/static/provider/kind/deploy.yaml
+          # unmodified copy of deploy/static/provider/kind/deploy.yaml from ingress-nginx controller-v1.12.1, kept here so a failed download can't break the run
+          kubectl apply -f exercise-3/live/ingress-nginx-v1.12.1-kind.yaml
           kubectl -n ingress-nginx wait --for=condition=complete job --all --timeout=180s
           kubectl -n ingress-nginx wait --for=condition=ready pod -l app.kubernetes.io/component=controller --timeout=180s
           # the admission webhook starts answering a few seconds after the pod is Ready
